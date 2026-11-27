@@ -1,11 +1,11 @@
 import React from "react";
 import Link from "next/link";
 import { generateMetadata } from '@/utils';
-import { H2, LegalPage, Mail, OPERATOR } from "../legal";
+import { H2, LegalPage, Mail, OPERATOR_FULL } from "../legal";
 
 export const metadata = generateMetadata({
   title: "MagicReels Terms of Use - RhythmiqCX",
-  description: "The rules for using the MagicReels app: credits, your stories and reels, what you can't make, and our responsibilities.",
+  description: "The terms for using the MagicReels app: credits, AI-made reels, your responsibilities and the limits of our liability.",
   alternates: {
     canonical: "/magicreels/terms"
   },
@@ -13,81 +13,109 @@ export const metadata = generateMetadata({
 
 export default function MagicReelsTermsPage() {
   return (
-    <LegalPage title="MagicReels Terms of Use" lede="The rules for using MagicReels, in plain words.">
-      <H2>1. About these terms</H2>
+    <LegalPage title="MagicReels Terms of Use" lede="Please read these terms before using MagicReels.">
+      <H2>1. Agreement</H2>
       <p className="text-ink2">
-        MagicReels (the &quot;App&quot;) is made by {OPERATOR} (&quot;we&quot;, &quot;us&quot;). By using the
-        App you agree to these terms and to our <Link href="/magicreels/privacy">privacy policy</Link>. You
-        must be 18 or older to use the App.
+        These terms are an agreement between you and {OPERATOR_FULL} (&quot;we&quot;, &quot;us&quot;), which
+        runs the MagicReels app (the &quot;App&quot;). By installing or using the App, you accept these terms,
+        our <Link href="/magicreels/privacy">privacy policy</Link> and our{" "}
+        <Link href="/magicreels/refunds">refund and cancellation policy</Link>. If you don&apos;t agree, don&apos;t
+        use the App. You must be 18 or older to use it.
       </p>
 
-      <H2>2. Credits</H2>
-      <ul className="text-ink2">
-        <li>Making a reel uses credits. The App shows how many before you make each one.</li>
-        <li>Credits come in packs. The price, the number of credits and how long they last are shown in the App before you pay (today: 25 credits for ₹299, valid for 3 months).</li>
-        <li>Your first picture reel on a phone is free to watch. Downloading or sharing it uses 1 credit. Saving an Explore video uses 1 credit the first time.</li>
-        <li>If a reel fails or we refuse to make it, its credits go back to your balance automatically.</li>
-        <li>Credits are not money. They can&apos;t be transferred, sold or exchanged for cash, and they end on the expiry date shown in the App.</li>
-        <li>Refunds follow our <Link href="/magicreels/refunds">refund policy</Link>.</li>
-      </ul>
-
-      <H2>3. Your stories and reels</H2>
-      <ul className="text-ink2">
-        <li>What you write stays yours. You let us and the services in our privacy policy use your lines to make your reels.</li>
-        <li>You can use the reels you make, including posting them on social media.</li>
-        <li>Reels are made by AI. They can contain mistakes, strange pictures or facts that are not true. Watch them before you share them.</li>
-        <li>You are responsible for the reels you make and where you post them. When you post, follow that platform&apos;s rules for AI-made content, such as labelling it as made with AI.</li>
-        <li>We won&apos;t show your reels to other people (for example in Explore or in our ads) without asking you first.</li>
-      </ul>
-
-      <H2>4. What you can&apos;t make</H2>
-      <p className="text-ink2">Don&apos;t use the App to make or share:</p>
-      <ul className="text-ink2">
-        <li>sexual content or nudity, or anything sexual or harmful involving children;</li>
-        <li>hate or harassment against any person or group;</li>
-        <li>content that mocks or insults any religion, caste or community;</li>
-        <li>content that promotes self-harm, drugs or crime;</li>
-        <li>content meant to mislead people, such as fake news, fake endorsements or false claims about real people;</li>
-        <li>anything else that is illegal in India.</li>
-      </ul>
+      <H2>2. The App</H2>
       <p className="text-ink2">
-        You can make stories about real people, such as sports stars or historical figures, but you must not
-        use them to defame anyone, put false words in their mouth or suggest they endorse something.
-      </p>
-      <p className="text-ink2">
-        We may refuse lines, remove reels and suspend accounts that break these rules. If you keep breaking
-        them, we may close your account without a refund.
+        The App makes short videos (&quot;reels&quot;) with artificial intelligence from the lines you give it.
+        We may change, limit, suspend or stop any part of the App, its features, prices, credit rules or free
+        offers at any time, with or without notice.
       </p>
 
-      <H2>5. Reporting</H2>
+      <H2>3. Credits</H2>
       <p className="text-ink2">
-        Every reel and Explore video has a Report button. We review reports and act on the ones that break
-        these terms. You can also email <Mail />.
+        Credits let you use features of the App. They are not money, have no cash value, can&apos;t be
+        transferred, sold or exchanged, and end on the expiry date shown in the App. Purchases are final and
+        are not refunded, except as our <Link href="/magicreels/refunds">refund and cancellation policy</Link>{" "}
+        says. We may remove credits that were obtained through fraud, a chargeback, a technical error or a
+        breach of these terms. Free reels and free credits are offered at our discretion and can be changed or
+        withdrawn at any time.
       </p>
 
-      <H2>6. Changes to the App</H2>
+      <H2>4. AI-made content</H2>
       <p className="text-ink2">
-        We may change features and prices. New prices only apply to packs bought after the change. If we
-        close the App, we will tell you in the App at least 30 days before.
+        Reels, stories, pictures and voices are generated automatically by third-party AI models. We don&apos;t
+        review them before you see them. They may be inaccurate, unexpected, offensive or similar to other
+        content, and we don&apos;t promise that they are original, correct or free of anyone else&apos;s rights.
+        You use them at your own risk.
       </p>
 
-      <H2>7. Our responsibility</H2>
+      <H2>5. Your responsibility</H2>
       <p className="text-ink2">
-        We work hard to keep the App running and your reels safe, but the App is provided &quot;as is&quot;,
-        without promises that it will always be available or free of errors. As far as the law allows, our
-        total responsibility to you for any claim is limited to what you paid us in the 3 months before the
-        claim.
+        You are solely responsible for the lines you enter and for every reel you download, share or post,
+        including making sure it follows the law and the rules of the platform you post it on (such as labelling
+        it as made with AI). If you make reels about real people, you must not use them to defame,
+        impersonate or mislead anyone, or to suggest that someone endorses something. Any claim about a reel
+        you made or shared is your responsibility.
       </p>
 
-      <H2>8. Law and disputes</H2>
+      <H2>6. What you can&apos;t do</H2>
       <p className="text-ink2">
-        These terms follow the laws of India, and the courts of India decide any dispute. Please email us
-        first: most problems can be fixed quickly.
+        Don&apos;t use the App to make or share sexual content or nudity, anything sexual or harmful involving
+        children, hate or harassment, content that insults any religion, caste or community, content that
+        promotes self-harm, drugs or crime, fake news or fake endorsements, or anything else that is illegal.
+        Don&apos;t misuse the App, copy it, overload it, get around its limits or access it by automated means.
+        We may refuse any line, remove any reel, and suspend or close any account at our sole discretion,
+        without notice and without refund.
       </p>
 
-      <H2>9. Contact us</H2>
+      <H2>7. Permission to use your content</H2>
       <p className="text-ink2">
-        Questions about these terms: <Mail />
+        You keep the rights you have in the lines you write. You give us a worldwide, free, permanent licence to
+        store, use, copy, change and show your lines and reels to run, improve and promote the App.
+      </p>
+
+      <H2>8. No guarantees</H2>
+      <p className="text-ink2">
+        The App and everything it makes are provided &quot;as is&quot; and &quot;as available&quot;, without
+        any guarantees or warranties of any kind, including that the App will work without interruption or
+        errors, that reels will be accurate or suitable for any purpose, or that your reels will stay stored.
+        Keep your own copy of reels you want to keep.
+      </p>
+
+      <H2>9. Limits of our liability</H2>
+      <p className="text-ink2">
+        As far as the law allows, we are not liable for any indirect, incidental, special or consequential
+        loss, or for any loss of data, content, profits, income or reputation, arising from the App or any
+        reel. Our total liability for any claim is limited to the amount you paid us in the 30 days before the
+        claim arose.
+      </p>
+
+      <H2>10. Your promise to us</H2>
+      <p className="text-ink2">
+        You agree to protect us from, and pay for, any claims, losses and costs (including legal fees) that
+        arise from your use of the App, the lines you enter, the reels you share or your breaking these terms.
+      </p>
+
+      <H2>11. Other services</H2>
+      <p className="text-ink2">
+        Payments are handled by Razorpay, and the App relies on other services such as Google and AI
+        providers. We are not responsible for their services, failures or delays.
+      </p>
+
+      <H2>12. Changes to these terms</H2>
+      <p className="text-ink2">
+        We may change these terms at any time by updating this page. Using the App after a change means you
+        accept the new terms.
+      </p>
+
+      <H2>13. Law and courts</H2>
+      <p className="text-ink2">
+        These terms are governed by the laws of India. The courts at Udham Singh Nagar, Uttarakhand have
+        exclusive jurisdiction over any dispute.
+      </p>
+
+      <H2>14. Contact</H2>
+      <p className="text-ink2">
+        Questions or complaints: <Mail />
       </p>
     </LegalPage>
   );

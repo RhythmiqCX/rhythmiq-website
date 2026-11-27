@@ -28,7 +28,7 @@ export default function MagicReelsDeleteAccountPage() {
       </p>
 
       <H2>3. What we delete</H2>
-      <p className="text-ink2">Within 7 days, and we confirm by email:</p>
+      <p className="text-ink2">Within 30 days of your request:</p>
       <ul className="text-ink2">
         <li>your account and its ID;</li>
         <li>all your reels: videos, pictures, voice, story text and the lines you wrote;</li>

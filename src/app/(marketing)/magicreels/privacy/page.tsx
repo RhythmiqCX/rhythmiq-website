@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { generateMetadata } from '@/utils';
-import { H2, LegalPage, Mail, OPERATOR } from "../legal";
+import { H2, LegalPage, Mail, OPERATOR_FULL } from "../legal";
 
 export const metadata = generateMetadata({
   title: "MagicReels Privacy Policy - RhythmiqCX",
@@ -16,7 +16,7 @@ export default function MagicReelsPrivacyPage() {
     <LegalPage title="MagicReels Privacy Policy" lede="What our app collects, why, who helps us run it, and how to delete your data.">
       <p className="text-ink2">
         MagicReels (the &quot;App&quot;) is an Android app that turns one line into a short story video made
-        with AI. It is made by {OPERATOR} (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;). This policy
+        with AI. It is made by {OPERATOR_FULL} (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;). This policy
         explains what information the App collects and how it is used. It only covers the App.
       </p>
 
@@ -98,8 +98,8 @@ export default function MagicReelsPrivacyPage() {
       <H2 id="delete">6. Deleting your account</H2>
       <p className="text-ink2">
         In the App, open Settings and tap Delete my account, or email <Mail /> with your ID (shown in
-        Settings, under Help). We delete your account, reels, story text, phone number and handles within 7
-        days and confirm by email. Payment records we must keep by law are kept. Full steps:{" "}
+        Settings, under Help). We delete your account, reels, story text, phone number and handles within 30
+        days. Payment records we must keep by law are kept. Full steps:{" "}
         <Link href="/magicreels/delete-account">delete your MagicReels account</Link>.
       </p>
 

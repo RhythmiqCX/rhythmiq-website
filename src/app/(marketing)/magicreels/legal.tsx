@@ -3,7 +3,10 @@ import Link from "next/link";
 
 // Shared bits for the MagicReels app's legal pages (privacy, terms, refunds, account deletion).
 // These URLs are in the Play Store listing and inside the app, so keep the paths stable.
-export const OPERATOR = "RhythmiqCX";
+// The business behind MagicReels (GST trade name of the proprietorship; legal name and address stay off
+// this public site)
+export const OPERATOR = "Rhythmiq Technologies";
+export const OPERATOR_FULL = "Rhythmiq Technologies, a sole proprietorship registered in Uttarakhand, India";
 export const SUPPORT_EMAIL = "support@rhythmiqcx.com";
 export const UPDATED = "November 28, 2026";
 
@@ -27,7 +30,7 @@ export function LegalPage({ title, lede, children }: { title: string; lede: stri
               {" · "}
               <Link href="/magicreels/terms">Terms of use</Link>
               {" · "}
-              <Link href="/magicreels/refunds">Refunds</Link>
+              <Link href="/magicreels/refunds">Refunds and cancellations</Link>
               {" · "}
               <Link href="/magicreels/delete-account">Delete your account</Link>
             </p>
