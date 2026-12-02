@@ -125,7 +125,7 @@ export default function MagicReelsPrivacyPage() {
 
       <H2>10. Changes to this policy</H2>
       <p className="text-ink2">
-        If we change this policy, we will update this page and the date at the top. For big changes, we will
+        If we change this policy, we will update this page. For big changes, we will
         also tell you in the App.
       </p>
 

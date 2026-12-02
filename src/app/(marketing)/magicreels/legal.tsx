@@ -8,7 +8,6 @@ import Link from "next/link";
 export const OPERATOR = "Rhythmiq Technologies";
 export const OPERATOR_FULL = "Rhythmiq Technologies, a sole proprietorship registered in Uttarakhand, India";
 export const SUPPORT_EMAIL = "support@rhythmiqcx.com";
-export const UPDATED = "December 2, 2026";
 
 export function LegalPage({ title, lede, children }: { title: string; lede: string; children: React.ReactNode }) {
   return (
@@ -23,7 +22,6 @@ export function LegalPage({ title, lede, children }: { title: string; lede: stri
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
           <div className="prose prose-lg max-w-none prose-headings:font-sans prose-headings:text-ink prose-p:text-ink2 prose-li:text-ink2 prose-a:text-coral prose-a:no-underline hover:prose-a:underline">
-            <p className="text-ink2">Last updated: {UPDATED}</p>
             {children}
             <p className="text-ink2 mt-12">
               <Link href="/magicreels/privacy">Privacy policy</Link>
