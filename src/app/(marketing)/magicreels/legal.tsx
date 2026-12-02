@@ -8,7 +8,7 @@ import Link from "next/link";
 export const OPERATOR = "Rhythmiq Technologies";
 export const OPERATOR_FULL = "Rhythmiq Technologies, a sole proprietorship registered in Uttarakhand, India";
 export const SUPPORT_EMAIL = "support@rhythmiqcx.com";
-export const UPDATED = "November 28, 2026";
+export const UPDATED = "December 2, 2026";
 
 export function LegalPage({ title, lede, children }: { title: string; lede: string; children: React.ReactNode }) {
   return (

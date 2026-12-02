@@ -97,7 +97,7 @@ export default function MagicReelsTermsPage() {
 
       <H2>11. Other services</H2>
       <p className="text-ink2">
-        Payments are handled by Razorpay, and the App relies on other services such as Google and AI
+        Payments are handled by our payment partner, and the App relies on other services such as Google and AI
         providers. We are not responsible for their services, failures or delays.
       </p>
 

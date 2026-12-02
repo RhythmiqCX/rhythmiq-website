@@ -40,11 +40,11 @@ export default function MagicReelsPrivacyPage() {
         </li>
         <li>
           <strong>Phone number.</strong> Only when you buy credits. We use it for the payment, your receipt
-          and to find your purchase when you contact us. It is shared with Razorpay for the payment.
+          and to find your purchase when you contact us. It is shared with our payment partner for the payment.
         </li>
         <li>
-          <strong>Payments.</strong> Razorpay handles your card, UPI or wallet details. We never see them. We
-          keep the amount, date, status and Razorpay&apos;s payment ID.
+          <strong>Payments.</strong> Our payment partner handles your card, UPI or wallet details. We never see them. We
+          keep the amount, date, status and the payment ID.
         </li>
         <li>
           <strong>Instagram handle and Facebook name.</strong> Only if you add them, so we can show them on
@@ -69,7 +69,7 @@ export default function MagicReelsPrivacyPage() {
         <li><strong>OpenAI</strong>: writes the story from your line, checks lines against our content rules and powers &quot;Write for me&quot;. <strong>Groq</strong> may be used as a backup story writer.</li>
         <li><strong>fal.ai</strong>: draws the pictures and makes the moving scenes, using image and video models it hosts.</li>
         <li><strong>Sarvam AI</strong>: the narrator&apos;s voice.</li>
-        <li><strong>Razorpay</strong>: payments.</li>
+        <li><strong>Our payment partner</strong>: payments (UPI, cards and wallets).</li>
         <li><strong>PostHog</strong> (servers in the United States): app usage analytics.</li>
         <li><strong>Google</strong>: the Play Store and your phone&apos;s speech service.</li>
       </ul>

@@ -42,19 +42,19 @@ export default function MagicReelsRefundsPage() {
       <ul className="text-ink2">
         <li>
           <strong>Money taken, credits missing.</strong> Credits usually arrive within a few minutes. If they
-          don&apos;t, email us with the phone number you paid with and the Razorpay payment ID. Once we confirm
+          don&apos;t, email us with the phone number you paid with and the payment ID from your receipt. Once we confirm
           the payment reached us, we add the credits to your account.
         </li>
         <li>
           <strong>Failed payments.</strong> If a payment fails, it never reaches us. Any amount held by your
-          bank is returned by your bank or Razorpay on their own timeline, which we don&apos;t control.
+          bank is returned by your bank or our payment partner on their own timeline, which we don&apos;t control.
         </li>
       </ul>
 
       <H2>4. Our liability</H2>
       <p className="text-ink2">
         We are not responsible for delays, charges or errors by banks, UPI apps, card networks, wallets or
-        Razorpay. Our liability for any purchase is limited to the amount paid for that purchase.
+        our payment partner. Our liability for any purchase is limited to the amount paid for that purchase.
       </p>
 
       <H2>5. Chargebacks</H2>

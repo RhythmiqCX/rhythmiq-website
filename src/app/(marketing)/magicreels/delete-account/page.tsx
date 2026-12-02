@@ -41,7 +41,7 @@ export default function MagicReelsDeleteAccountPage() {
 
       <H2>4. What we keep</H2>
       <p className="text-ink2">
-        Records of payments (amount, date, Razorpay payment ID and the phone number on the receipt) are kept
+        Records of payments (amount, date, payment ID and the phone number on the receipt) are kept
         as long as Indian tax and accounting law requires, then deleted. Videos you saved to your phone or
         posted elsewhere are yours, so we can&apos;t delete those.
       </p>
