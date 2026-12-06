@@ -59,6 +59,14 @@ export default function MagicReelsPrivacyPage() {
           address), linked to your random account ID. We never send your story text to analytics. We use this
           to find problems and improve the App.
         </li>
+        <li>
+          <strong>Ad measurement.</strong> The App uses Meta&apos;s SDK to tell Meta (Facebook and Instagram) when
+          the App is installed and opened, when you watch a reel, open the payment page or buy credits (with the
+          amount), along with your phone&apos;s advertising ID and basic device details. Meta uses this to show us
+          which of our ads work and to show our ads to people who may like the App. We never send Meta your
+          story text, phone number or account ID. You can reset or delete your advertising ID in your
+          phone&apos;s settings (Settings, then Google, then Ads), which stops this being linked to you.
+        </li>
       </ul>
 
       <H2>3. Services that help us run the App</H2>
@@ -71,12 +79,13 @@ export default function MagicReelsPrivacyPage() {
         <li><strong>Sarvam AI</strong>: the narrator&apos;s voice.</li>
         <li><strong>Our payment partner</strong>: payments (UPI, cards and wallets).</li>
         <li><strong>PostHog</strong> (servers in the United States): app usage analytics.</li>
+        <li><strong>Meta</strong> (Facebook and Instagram): measures which of our ads bring people to the App (see Ad measurement above).</li>
         <li><strong>Google</strong>: the Play Store and your phone&apos;s speech service.</li>
       </ul>
       <p className="text-ink2">
         These services handle data for us under their own terms and privacy policies. Some of them are outside
-        India, so your data may be processed in other countries. We don&apos;t sell your personal information
-        and we don&apos;t use it for advertising.
+        India, so your data may be processed in other countries. We don&apos;t sell your personal information.
+        The only data used for advertising is the ad measurement described above.
       </p>
 
       <H2>4. Content rules</H2>
