@@ -80,7 +80,7 @@ export default function MagicReelsPrivacyPage() {
         <li><strong>Our payment partner</strong>: payments (UPI, cards and wallets).</li>
         <li><strong>PostHog</strong> (servers in the United States): app usage analytics.</li>
         <li><strong>Meta</strong> (Facebook and Instagram): measures which of our ads bring people to the App (see Ad measurement above).</li>
-        <li><strong>Google</strong>: the Play Store and your phone&apos;s speech service.</li>
+        <li><strong>Google</strong>: the Play Store, your phone&apos;s speech service, and notifications (if you allow them, we keep a notification address for your phone so we can tell you when a reel is ready).</li>
       </ul>
       <p className="text-ink2">
         These services handle data for us under their own terms and privacy policies. Some of them are outside
