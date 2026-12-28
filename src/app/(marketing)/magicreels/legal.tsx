@@ -3,10 +3,7 @@ import Link from "next/link";
 
 // Shared bits for the MagicReels app's legal pages (privacy, terms, refunds, account deletion).
 // These URLs are in the Play Store listing and inside the app, so keep the paths stable.
-// The business behind MagicReels (GST trade name of the proprietorship; legal name and address stay off
-// this public site)
-export const OPERATOR = "Rhythmiq Technologies";
-export const OPERATOR_FULL = "Rhythmiq Technologies, a sole proprietorship registered in Uttarakhand, India";
+export { OPERATOR_FULL } from "@/constants/business";
 export const SUPPORT_EMAIL = "support@rhythmiqcx.com";
 
 export function LegalPage({ title, lede, children }: { title: string; lede: string; children: React.ReactNode }) {

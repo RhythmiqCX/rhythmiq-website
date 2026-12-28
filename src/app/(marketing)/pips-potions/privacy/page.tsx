@@ -1,3 +1,4 @@
+import { OPERATOR_FULL } from "@/constants/business";
 import React from "react";
 import { generateMetadata } from '@/utils';
 
@@ -28,7 +29,7 @@ export default function PipsPotionsPrivacyPage() {
             <p className="text-ink2">Last updated: October 3, 2026</p>
             <p className="text-ink2">
               Pip&apos;s Potions: Brew &amp; Sort (the &quot;Game&quot;) is a mobile puzzle game made by
-              RhythmiqCX Inc. (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;). This policy explains what
+              {OPERATOR_FULL} (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;). This policy explains what
               information is collected when you play the Game and how it is used. It only covers the Game.
             </p>
 

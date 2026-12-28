@@ -1,4 +1,5 @@
 import React from "react";
+import { OPERATOR_FULL } from "@/constants/business";
 import { generateMetadata } from '@/utils';
 
 export const metadata = generateMetadata({
@@ -31,7 +32,7 @@ export default function PrivacyPolicyPage() {
               Please Read This Policy Carefully
             </p>
             <p className="text-ink2">
-              We, RhythmiqCX Inc. ("we", "us", "our"), are the owners of the
+              We, {OPERATOR_FULL} ("we", "us", "our"), are the owners of the
               software-as-a-service platform offered under the brand RhythmiqCX
               (collectively referred to as the "Services" or "Software" as the
               context may require).

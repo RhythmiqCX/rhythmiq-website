@@ -1,4 +1,5 @@
 import { LogoMark } from "@/components/marketing/restaurant/logo";
+import { OPERATOR } from "@/constants/business";
 import { DEV_DOMAIN } from "./constants";
 
 /**
@@ -25,7 +26,7 @@ const DevFooter = () => {
           className="flex flex-wrap justify-between gap-3.5 pt-[22px] text-[13px]"
           style={{ borderTop: "1px solid var(--line-dark)" }}
         >
-          <span>&copy; {new Date().getFullYear()} Rhythmiq, Inc.</span>
+          <span>&copy; {new Date().getFullYear()} {OPERATOR}</span>
           <span>The studio arm of Rhythmiq. We build the software businesses grow on.</span>
         </div>
       </div>

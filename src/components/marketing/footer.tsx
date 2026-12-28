@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Brand from "./restaurant/brand";
+import { OPERATOR } from "@/constants/business";
 import { BOOK_DEMO_URL, COMPARE_LINKS } from "@/constants/links";
 
 const FOOTER_COLUMNS: { title: string; links: { name: string; href: string }[] }[] = [
@@ -72,7 +73,7 @@ const Footer = () => {
           className="flex justify-between items-center flex-wrap gap-3.5 mt-10 lg:mt-[72px] pt-[22px] text-[13px]"
           style={{ borderTop: "1px solid var(--line-dark)" }}
         >
-          <span>&copy; {new Date().getFullYear()} Rhythmiq, Inc. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} {OPERATOR}. All rights reserved.</span>
           <span>Made for D2C brands that never want to lose an order.</span>
         </div>
       </div>

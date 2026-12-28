@@ -1,4 +1,5 @@
 import React from "react";
+import { OPERATOR, OPERATOR_FULL } from "@/constants/business";
 import { generateMetadata } from "@/utils";
 
 export const metadata = generateMetadata({
@@ -35,8 +36,8 @@ export default function TermsPage() {
             </p>
             <p className="text-ink2">
               These Terms & Conditions (“Terms”, “Agreement”) govern your access
-              and use of RhythmiqCX Inc.’s (“we”, “our”, “us”) software-as-a-service
-              platform, website, and related services (collectively, the
+              and use of the RhythmiqCX software-as-a-service platform, website, and
+              related services of {OPERATOR_FULL} (“we”, “our”, “us”) (collectively, the
               “Services”). By using our Services, you agree to comply with these
               Terms. If you do not agree, you may not use our Services.
             </p>
@@ -79,8 +80,8 @@ export default function TermsPage() {
             <h2 className="font-bold mt-8 text-ink">5. Intellectual Property</h2>
             <p className="text-ink2">
               All intellectual property rights in the Services, including software,
-              content, trademarks, and branding, remain the property of RhythmiqCX
-              Inc. or its licensors.
+              content, trademarks, and branding, remain the property of {OPERATOR}
+              or its licensors.
             </p>
 
             <h2 className="font-bold mt-8 text-ink">6. Third-Party Integrations</h2>
